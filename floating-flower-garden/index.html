@@ -171,6 +171,7 @@ for(let i=0;i<FLOWER_COUNT;i++){
  }
  flowerMotion.push({x,y,z,h,phase:Math.random()*6.28,sc});
 }
+for(let i=0;i<petalMeshes.length;i++) petalMeshes[i].count=petalSlots[i];
 scene.add(stems,centers,leaves,...petalMeshes);
 
 // Broad leafy silhouettes at the sides frame the view like looking into a real clearing.
