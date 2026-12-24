@@ -26,9 +26,9 @@
 </head>
 <body>
 <div class="intro" id="intro">
-  <div class="eyebrow">a quiet place to wander</div>
-  <h1>Moonlit Garden</h1>
-  <p>Where little things glow, and the night feels kind.</p>
+  <div class="eyebrow">a little world of wonder</div>
+  <h1>Secret Garden</h1>
+  <p>Follow the sunlight. Stay for the butterflies.</p>
 </div>
 <div class="controls">
   <button id="replay" type="button">↻ &nbsp; Wander again</button>
@@ -252,4 +252,7 @@ renderer.setAnimationLoop(()=>{
  p.needsUpdate=true;
  controls.update();composer.render();
 });
-addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight);});>
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight);}});
+</script>
+</body>
+</html>
